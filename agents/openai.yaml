@@ -1,0 +1,14 @@
+interface:
+  display_name: App Builder pro Max
+  short_description: Build, test, troubleshoot, and optimize applications
+  default_prompt: Use $app-builder-pro-max to implement and verify my application
+    change.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
